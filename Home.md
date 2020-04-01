@@ -11,3 +11,4 @@
 * a) 8 stendur fyrir slave address 8.
 * b) Það að engin tala er í master wire.begin() þýðir að I2C samskipti hefjast.
 ## 4.
+* [Myndband](https://www.youtube.com/watch?v=Vtt3cClXWv0)
