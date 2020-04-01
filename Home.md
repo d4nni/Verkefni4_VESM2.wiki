@@ -1,4 +1,7 @@
-# Verkefni 4 svör við spurningum
+# Verkefni 4 svör við spurningum og fleira
+## 1.
+* [TinkerCad dæmi 1](https://www.tinkercad.com/things/ju7sCPqISK4-epic-jarv/editel?tenant=circuits)
+* [TinkerCad dæmi 2](https://www.tinkercad.com/things/bpsFxC4B7wz-daring-kup/editel?tenant=circuits)
 ## I2C
 * [TinkerCad tengill](https://www.tinkercad.com/things/5MfmhXZWk7A-smooth-leelo/editel?tenant=circuits)
 ### i. Samstilltur samskiptastaðall er þegar að tvö tæki sem deila upplýsingum þurfa að deila sameiginlegu klukku merki.
