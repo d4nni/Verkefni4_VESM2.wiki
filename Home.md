@@ -12,3 +12,4 @@
 * b) Það að engin tala er í master wire.begin() þýðir að I2C samskipti hefjast.
 ## 4.
 * [Myndband](https://www.youtube.com/watch?v=Vtt3cClXWv0)
+![](https://github.com/d4nni/Verkefni4_VESM2/blob/master/20200401_141837%5B1%5D.jpg)
